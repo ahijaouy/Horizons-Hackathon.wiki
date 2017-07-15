@@ -1,11 +1,13 @@
-Tutor Me API Documentation
+# Tutor Me API Documentation
+
+***
+
 
 ### GET: /api/initialize
-Requires: n/a
-
 Returns:
 
     {
+        registered: boolean,
         user: {
             _id: String,
             __v: Number,
@@ -36,9 +38,8 @@ Returns:
     }
 
 ### GET: /api/rooms
-Requires: n/a
-
 Returns:
+
     {
         rooms: {
             _id: String,
