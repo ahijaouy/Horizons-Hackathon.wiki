@@ -36,6 +36,18 @@ Returns:
     }
 
 ### GET: /api/rooms
+Requires: n/a
+
+Returns:
+    {
+        rooms: {
+            _id: String,
+            __v: Number,
+            subject: String,
+            grade: String,
+            occupants: Number
+        }
+    }
 
 ### POST: /api/rooms
 Requires:
