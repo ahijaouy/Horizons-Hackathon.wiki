@@ -11,10 +11,17 @@ Returns:
         user: {
             _id: String,
             __v: Number,
+            local: {
+                role: String, //Should be 'STUDENT' or 'TUTOR'
+                school: String,
+                preferences: Array, //only for role='TUTOR'
+            }
             google: {
                 email: String,
                 name: String,
                 token: String,
+                refreshToken: String,
+                image: String,
                 id: String
             }
         }
